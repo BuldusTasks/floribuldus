@@ -17,8 +17,12 @@ to add a new exhibition go
 git add .
 git commit -m "fi"
 git push origin main
-npm run deploy
 
+  That's all: pushing to main builds and publishes the site automatically
+  (GitHub Actions, .github/workflows/deploy.yml). Takes a few minutes; check
+  progress in the repo's "Actions" tab.
+
+  Manual deploy from your PC (only if needed): npm run deploy
   (this runs: ng build --output-path=dist
               node scripts/generate-seo-pages.mjs dist/browser   <- SEO pages, sitemap.xml, llms.txt
               npx angular-cli-ghpages --dir=dist/browser --cname=floribuldus.ro)
