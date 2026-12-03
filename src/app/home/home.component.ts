@@ -20,8 +20,8 @@ export class HomeComponent implements OnInit, OnDestroy {
 
   ngOnInit(): void {
     this.seo.setPage({
-      title: 'Flori Bulduș – Romanian Abstract Painter, Cluj-Napoca | Official Website',
-      description: 'Flori Bulduș (b. 1956) is a Romanian visual artist from Cluj-Napoca. Abstract and mixed-media paintings exploring symbols – the Spiral, the Circle, Fire, Water, the Pearl. Gallery, exhibitions and contact.',
+      title: 'Flori Bulduș – Romanian Painter, Cluj-Napoca | Official Website',
+      description: 'Flori Bulduș (b. 1956) is a Romanian visual artist from Cluj-Napoca. Paintings and mixed-media works exploring symbols – the Spiral, the Circle, Fire, Water, the Pearl. Gallery, exhibitions and contact.',
       path: '/'
     });
 

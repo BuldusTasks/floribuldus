@@ -48,18 +48,18 @@ const ARTIST = {
   },
   descriptionEn:
     'Flori Bulduș (b. 1956, Mociu, Cluj County) is a Romanian visual artist based in Cluj-Napoca. ' +
-    'A graduate (BA and MA, painting) of the University of Art and Design of Cluj-Napoca, she creates abstract and mixed-media ' +
-    'paintings built on mythological and scientific symbols: the Spiral, the Circle, Fire, Water, the Pearl and the Nude.',
+    'A graduate (BA and MA, painting) of the University of Art and Design of Cluj-Napoca, she creates paintings and mixed-media ' +
+    'works built on mythological and scientific symbols: the Spiral, the Circle, Fire, Water, the Pearl and the Nude.',
   descriptionRo:
     'Flori Bulduș (n. 1956, Mociu, județul Cluj) este o artistă plastică din Cluj-Napoca, absolventă (licență și master, secția pictură) ' +
-    'a Universității de Artă și Design din Cluj-Napoca. Pictura sa abstractă și în tehnică mixtă explorează simboluri mitologice și ' +
+    'a Universității de Artă și Design din Cluj-Napoca. Lucrările sale de pictură și tehnică mixtă explorează simboluri mitologice și ' +
     'științifice: Spirala, Cercul, Focul, Apa, Perla și Nudul.',
 };
 
 const HOME = {
-  title: 'Flori Bulduș – Romanian Abstract Painter, Cluj-Napoca | Official Website',
+  title: 'Flori Bulduș – Romanian Painter, Cluj-Napoca | Official Website',
   description:
-    'Flori Bulduș (b. 1956) is a Romanian visual artist from Cluj-Napoca. Abstract and mixed-media paintings exploring symbols – ' +
+    'Flori Bulduș (b. 1956) is a Romanian visual artist from Cluj-Napoca. Paintings and mixed-media works exploring symbols – ' +
     'the Spiral, the Circle, Fire, Water, the Pearl. Gallery, exhibitions and contact.',
 };
 
@@ -462,7 +462,7 @@ Official website of the Romanian painter ${ARTIST.name} (also written "Flori Bul
 - Born: ${ARTIST.birthYear}, ${ARTIST.birthPlace}
 - Education: BA and MA in painting, University of Art and Design of Cluj-Napoca
 - Based in: ${ARTIST.city}, Romania
-- Practice: abstract painting, mixed media, oil and acrylic on canvas
+- Practice: painting (including abstract), mixed media, oil and acrylic on canvas
 - Recurring symbols: the Spiral, the Circle, Fire, Water, the Pearl, the Nude
 - Themes: space and time, mythology, the essence of things beyond their ordinary appearance
 
