@@ -20,14 +20,15 @@ jobs:
     env:
       NG_CLI_ANALYTICS: 'false'
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
           cache: npm
 
-      - run: npm ci
+      # npm install, not npm ci: package-lock.json is not fully in sync with package.json
+      - run: npm install --no-audit --no-fund
 
       # ng build + SEO pages, sitemap.xml, llms.txt
       - run: npm run build:site
