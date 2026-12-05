@@ -29,7 +29,9 @@ const ARTIST = {
   phoneDisplay: '+40 741 753 679',
   // Official photo of the artist (helps the Google knowledge panel). Put the file
   // in public/ and set e.g. 'assets/flori-buldus.jpg'. Leave null if none.
-  photo: null,
+  photo: 'assets/artist/flori-buldus.jpg', // 1414x2000 portrait
+  photoSquare: 'assets/artist/flori-buldus-square.jpg', // 1200x1200, used for sharing previews
+  photoSmall: 'assets/artist/flori-buldus-600.jpg', // 600x849, shown on the page
   // Every official profile of the artist: Facebook, Instagram, YouTube channel,
   // Wikidata, Wikipedia, artist union / gallery pages, Artmajeur, Saatchi ...
   // These "sameAs" links are the most important signal for a knowledge panel.
@@ -147,7 +149,9 @@ const personNode = {
   name: ARTIST.name,
   alternateName: ARTIST.alternateNames,
   url: `${SITE}/`,
-  ...(ARTIST.photo ? { image: abs(ARTIST.photo) } : {}),
+  ...(ARTIST.photo
+    ? { image: [abs(ARTIST.photo), ...(ARTIST.photoSquare ? [abs(ARTIST.photoSquare)] : [])] }
+    : {}),
   description: ARTIST.descriptionEn,
   jobTitle: 'Visual artist',
   hasOccupation: { '@type': 'Occupation', name: 'Painter' },
@@ -292,7 +296,7 @@ const homeHtml = render({
     description: HOME.description,
     path: '/',
     ogType: 'profile',
-    image: works[0]?.images[0],
+    image: ARTIST.photoSquare || ARTIST.photo || works[0]?.images[0],
     graph: [
       personNode,
       studioNode,
@@ -306,6 +310,7 @@ const homeHtml = render({
         isPartOf: { '@id': WEBSITE_ID },
         mainEntity: { '@id': ARTIST_ID },
         about: { '@id': ARTIST_ID },
+        ...(ARTIST.photo ? { primaryImageOfPage: abs(ARTIST.photo) } : {}),
         inLanguage: 'en',
       },
       {
@@ -318,7 +323,11 @@ const homeHtml = render({
   bodyHtml: body(`
         <h1>${esc(ARTIST.name)} – visual artist, Cluj-Napoca</h1>
         <p><strong>The World of Symbols.</strong> A visual artist who explores the essence of the world through abstract painting.</p>
-        <h2>About the artist</h2>
+        <h2>About the artist</h2>${
+          ARTIST.photoSmall
+            ? `\n        <img src="/${encodeURI(ARTIST.photoSmall)}" alt="${esc(ARTIST.name)}, Romanian painter" width="600" height="849">`
+            : ''
+        }
         <p>${esc(ARTIST.descriptionEn)}</p>
         <p>Flori Bulduș was born in 1956 in the Transylvanian commune of Mociu, in Cluj County. She completed her bachelor's and master's studies at the University of Art and Design in Cluj-Napoca, in the painting department. She lives and works in Cluj-Napoca.</p>
         <p lang="ro">${esc(ARTIST.descriptionRo)}</p>
