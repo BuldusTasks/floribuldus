@@ -20,7 +20,7 @@ import path from 'node:path';
 const SITE = 'https://floribuldus.ro';
 const ARTIST = {
   name: 'Flori Bulduș',
-  alternateNames: ['Flori Buldus'],
+  alternateNames: ['Flori Buldus', 'Floarea Bulduș', 'Floarea Hesmeșan Bulduș'],
   birthYear: '1956',
   birthPlace: 'Mociu, Cluj County, Romania',
   city: 'Cluj-Napoca',
@@ -37,11 +37,18 @@ const ARTIST = {
   // These "sameAs" links are the most important signal for a knowledge panel.
   sameAs: [
     'https://www.facebook.com/flori.buldus/',
+    'https://www.instagram.com/flori_buldus/',
     'https://www.wikidata.org/wiki/Q142447916',
   ],
   // Independent pages about her (press, exhibitions). Shown as "subjectOf" in the
   // structured data so search engines can corroborate who she is.
   coverage: [
+    {
+      url: 'https://tribuna-magazine.com/dialog-vizual/',
+      name: 'Dialog vizual',
+      publisher: 'Tribuna',
+      author: 'Silvia Suciu',
+    },
     {
       url: 'https://uaprcluj.ro/2026/06/28/floarea-buldus-timpul-mitic/',
       name: 'Floarea Bulduș – ”Timpul mitic”',
@@ -201,6 +208,7 @@ const personNode = {
     headline: c.name,
     inLanguage: 'ro',
     publisher: { '@type': 'Organization', name: c.publisher },
+    ...(c.author ? { author: { '@type': 'Person', name: c.author } } : {}),
     ...(c.date ? { datePublished: c.date } : {}),
   })),
 };
