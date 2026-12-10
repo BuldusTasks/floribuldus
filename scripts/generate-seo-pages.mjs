@@ -44,6 +44,11 @@ const ARTIST = {
   // structured data so search engines can corroborate who she is.
   coverage: [
     {
+      url: 'https://galeriemontage.com/catalog-septem/flori-buldus/',
+      name: 'Flori Bulduș — SEPTEM, păcatele capitale',
+      publisher: 'Galeria Montage',
+    },
+    {
       url: 'https://tribuna-magazine.com/dialog-vizual/',
       name: 'Dialog vizual',
       publisher: 'Tribuna',
@@ -81,9 +86,9 @@ const ARTIST = {
   descriptionRo:
     'Flori Bulduș (n. 1956, Mociu, județul Cluj) este pictoriță profesionistă din Cluj-Napoca, absolventă (licență și master, secția pictură) a Universității de Artă și Design din Cluj-Napoca. Pictura sa vorbește despre timp și mit: creaturi mitice și legende precum zborul lui Icar, Lilith sau cutia Pandorei apar printre simboluri care tind adesea spre abstract. Fiecare lucrare ascunde un mesaj pe care privitorul este invitat să îl descopere.',
   exhibitionsEn:
-    'In 2026 she showed the exhibition Timpul mitic (Mythic Time) at the Turnul Croitorilor urban culture centre in Cluj-Napoca and opened her studio to the public during Noaptea Albă a Galeriilor (White Night of Galleries).',
+    'In 2026 she showed the exhibition Timpul mitic (Mythic Time) at the Turnul Croitorilor urban culture centre in Cluj-Napoca, took part in SEPTEM – Păcatele capitale at Galeria Montage with her painting Lilith, and opened her studio to the public during Noaptea Albă a Galeriilor (White Night of Galleries). Earlier, she exhibited alongside Vera Dan in Dialog vizual at Platinia Art House Gallery.',
   exhibitionsRo:
-    'În 2026 a expus „Timpul mitic” la Centrul de Cultură Urbană „Turnul Croitorilor” din Cluj-Napoca și și-a deschis atelierul publicului în cadrul Nopții Albe a Galeriilor.',
+    'În 2026 a expus „Timpul mitic” la Centrul de Cultură Urbană „Turnul Croitorilor” din Cluj-Napoca, a participat cu lucrarea „Lilith” la expoziția SEPTEM – Păcatele capitale de la Galeria Montage și și-a deschis atelierul publicului în cadrul Nopții Albe a Galeriilor. Anterior a expus alături de Vera Dan în expoziția „Dialog vizual” de la Platinia Art House Gallery.',
 };
 
 const HOME = {
