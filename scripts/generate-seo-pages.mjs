@@ -37,6 +37,27 @@ const ARTIST = {
   // These "sameAs" links are the most important signal for a knowledge panel.
   sameAs: [
     'https://www.facebook.com/flori.buldus/',
+    'https://www.wikidata.org/wiki/Q142447916',
+  ],
+  // Independent pages about her (press, exhibitions). Shown as "subjectOf" in the
+  // structured data so search engines can corroborate who she is.
+  coverage: [
+    {
+      url: 'https://uaprcluj.ro/2026/06/28/floarea-buldus-timpul-mitic/',
+      name: 'Floarea Bulduș – ”Timpul mitic”',
+      publisher: 'Filiala Cluj-Napoca a Uniunii Artiștilor Plastici din România',
+      date: '2026-06-28',
+    },
+    {
+      url: 'https://2026.noapteagaleriilor.ro/ro/cluj-napoca/proiect/1385',
+      name: 'Art Studio - Flori Bulduș',
+      publisher: 'Noaptea Albă a Galeriilor',
+    },
+    {
+      url: 'https://clujtoday.ro/noaptea-alba-a-galeriilor-la-cluj-napoca-trei-zile-in-care-orasul-devine-un-traseu-artistic/',
+      name: 'Noaptea Albă a Galeriilor la Cluj-Napoca: trei zile în care orașul devine un traseu artistic',
+      publisher: 'ClujToday',
+    },
   ],
   studio: {
     name: 'Atelier de pictură - Flori Buldus',
@@ -176,6 +197,14 @@ const personNode = {
   workLocation: { '@id': STUDIO_ID },
   mainEntityOfPage: `${SITE}/`,
   sameAs: ARTIST.sameAs,
+  subjectOf: ARTIST.coverage.map((c) => ({
+    '@type': 'Article',
+    url: c.url,
+    headline: c.name,
+    inLanguage: 'ro',
+    publisher: { '@type': 'Organization', name: c.publisher },
+    ...(c.date ? { datePublished: c.date } : {}),
+  })),
 };
 
 const studioNode = {
