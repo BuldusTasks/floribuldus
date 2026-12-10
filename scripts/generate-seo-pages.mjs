@@ -70,28 +70,26 @@ const ARTIST = {
     googleMaps: 'https://www.google.com/maps?cid=13591492513286647065',
   },
   descriptionEn:
-    'Flori Bulduș (b. 1956, Mociu, Cluj County) is a Romanian visual artist based in Cluj-Napoca. ' +
-    'A graduate (BA and MA, painting) of the University of Art and Design of Cluj-Napoca, she creates paintings and mixed-media ' +
-    'works built on mythological and scientific symbols: the Spiral, the Circle, Fire, Water, the Pearl and the Nude.',
+    'Flori Bulduș (b. 1956, Mociu, Cluj County) is a Romanian professional painter based in Cluj-Napoca. She graduated in painting (BA and MA) from the University of Art and Design of Cluj-Napoca. Her work is about time and myth: mythical creatures and legends such as the flight of Icarus, Lilith and Pandora\'s box appear among symbols that often lean towards the abstract. Every painting holds a hidden message for the viewer to discover.',
   descriptionRo:
-    'Flori Bulduș (n. 1956, Mociu, județul Cluj) este o artistă plastică din Cluj-Napoca, absolventă (licență și master, secția pictură) ' +
-    'a Universității de Artă și Design din Cluj-Napoca. Lucrările sale de pictură și tehnică mixtă explorează simboluri mitologice și ' +
-    'științifice: Spirala, Cercul, Focul, Apa, Perla și Nudul.',
+    'Flori Bulduș (n. 1956, Mociu, județul Cluj) este pictoriță profesionistă din Cluj-Napoca, absolventă (licență și master, secția pictură) a Universității de Artă și Design din Cluj-Napoca. Pictura sa vorbește despre timp și mit: creaturi mitice și legende precum zborul lui Icar, Lilith sau cutia Pandorei apar printre simboluri care tind adesea spre abstract. Fiecare lucrare ascunde un mesaj pe care privitorul este invitat să îl descopere.',
+  exhibitionsEn:
+    'In 2026 she showed the exhibition Timpul mitic (Mythic Time) at the Turnul Croitorilor urban culture centre in Cluj-Napoca and opened her studio to the public during Noaptea Albă a Galeriilor (White Night of Galleries).',
+  exhibitionsRo:
+    'În 2026 a expus „Timpul mitic” la Centrul de Cultură Urbană „Turnul Croitorilor” din Cluj-Napoca și și-a deschis atelierul publicului în cadrul Nopții Albe a Galeriilor.',
 };
 
 const HOME = {
   title: 'Flori Bulduș – Romanian Painter, Cluj-Napoca | Official Website',
   description:
-    'Flori Bulduș (b. 1956) is a Romanian visual artist from Cluj-Napoca. Paintings and mixed-media works exploring symbols – ' +
-    'the Spiral, the Circle, Fire, Water, the Pearl. Gallery, exhibitions and contact.',
+    'Flori Bulduș (b. 1956) is a Romanian painter from Cluj-Napoca. Paintings about time and myth – Icarus, Pandora\'s box – full of symbols and hidden messages.',
 };
 
 const CONCEPT = [
-  'In her paintings, Flori Bulduș emphasizes the essential aspects of life and experiments with mixed media techniques, being in a constant search for the essence of things, beyond their ordinary appearance.',
-  'Her sources of inspiration stem from life itself, which she observes with an ever-open artistic eye, always ready to capture the artistic dimension of every event or everyday occurrence.',
-  'At the same time, the artist is passionate about philosophical themes such as space and time—subjects often explored by painters, poets, and philosophers alike.',
-  'She brings her own original contribution to these realms of interpretation, incorporating in her works symbols of mythological or scientific nature.',
-  'Some of the recurring symbols in Flori Bulduș’s abstract painting include the Spiral, the Circle, Fire, Water, the Pearl, and the Nude—all reimagined in an innovative manner, evoking with renewed power the feelings and emotions of those who view her art.',
+  'Time is the central theme of Flori Bulduș’s painting, and myth is the language she uses to speak about it.',
+  'Mythical creatures and legends return again and again in her work: the flight of Icarus, Lilith, Pandora’s box. They appear among symbols that are often on the abstract side – the Spiral, the Circle, Fire, Water, the Pearl and the Nude – reimagined in each new canvas.',
+  'She paints in oil and acrylic and also experiments with mixed media techniques.',
+  'Every painting holds a hidden message. Nothing is spelled out: the works are meant to be looked at slowly, and the meaning is left for the viewer to discover.',
 ];
 
 // ---------------------------------------------------------------------------
@@ -191,7 +189,7 @@ const personNode = {
     alternateName: 'Universitatea de Artă și Design din Cluj-Napoca',
     sameAs: 'https://en.wikipedia.org/wiki/University_of_Art_and_Design_of_Cluj-Napoca',
   },
-  knowsAbout: ['Abstract painting', 'Mixed media', 'Oil painting', 'Acrylic painting', 'Symbolism in art'],
+  knowsAbout: ['Painting', 'Mythology in art', 'Symbolism in art', 'Abstract painting', 'Oil painting', 'Acrylic painting', 'Mixed media'],
   email: `mailto:${ARTIST.email}`,
   telephone: ARTIST.phone,
   workLocation: { '@id': STUDIO_ID },
@@ -359,7 +357,9 @@ const homeHtml = render({
         }
         <p>${esc(ARTIST.descriptionEn)}</p>
         <p>Flori Bulduș was born in 1956 in the Transylvanian commune of Mociu, in Cluj County. She completed her bachelor's and master's studies at the University of Art and Design in Cluj-Napoca, in the painting department. She lives and works in Cluj-Napoca.</p>
+        <p>${esc(ARTIST.exhibitionsEn)}</p>
         <p lang="ro">${esc(ARTIST.descriptionRo)}</p>
+        <p lang="ro">${esc(ARTIST.exhibitionsRo)}</p>
         <h2>Artistic concept</h2>
 ${CONCEPT.map((p) => `        <p>${esc(p)}</p>`).join('\n')}
         <h2 id="gallery">Paintings</h2>${worksList()}
@@ -500,7 +500,8 @@ Official website of the Romanian painter ${ARTIST.name} (also written "Flori Bul
 - Born: ${ARTIST.birthYear}, ${ARTIST.birthPlace}
 - Education: BA and MA in painting, University of Art and Design of Cluj-Napoca
 - Based in: ${ARTIST.city}, Romania
-- Practice: painting (including abstract), mixed media, oil and acrylic on canvas
+- Themes: time and myth – mythical creatures and legends (Icarus, Lilith, Pandora's box), symbols that often lean towards the abstract, hidden messages for the viewer to discover
+- Practice: painting in oil and acrylic on canvas, mixed media
 - Recurring symbols: the Spiral, the Circle, Fire, Water, the Pearl, the Nude
 - Themes: space and time, mythology, the essence of things beyond their ordinary appearance
 
